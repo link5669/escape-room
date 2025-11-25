@@ -1,0 +1,62 @@
+.escape-room {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fffce8;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.lock {
+  margin-bottom: 2rem;
+  background: #ffffffb5;
+  border-radius: 8px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.lock h3 {
+  margin-bottom: 0.5rem;
+}
+
+input {
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  width: 180px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-left: 10px;
+  padding: 0.5rem 1rem;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1259a8;
+}
+
+.unlocked {
+  margin-top: 1rem;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.success {
+  background: #e8ffe8;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.2rem;
+}
